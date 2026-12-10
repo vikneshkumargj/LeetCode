@@ -331,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/vikneshkumargj/LeetCode/tree/master/0176-second-highest-salary) |
 | [0183-customers-who-never-order](https://github.com/vikneshkumargj/LeetCode/tree/master/0183-customers-who-never-order) |
 | [0197-rising-temperature](https://github.com/vikneshkumargj/LeetCode/tree/master/0197-rising-temperature) |
 | [0595-big-countries](https://github.com/vikneshkumargj/LeetCode/tree/master/0595-big-countries) |
