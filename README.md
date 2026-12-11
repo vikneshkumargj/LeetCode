@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/vikneshkumargj/LeetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/vikneshkumargj/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/vikneshkumargj/LeetCode/tree/master/0268-missing-number) |
+| [0507-perfect-number](https://github.com/vikneshkumargj/LeetCode/tree/master/0507-perfect-number) |
 | [0989-add-to-array-form-of-integer](https://github.com/vikneshkumargj/LeetCode/tree/master/0989-add-to-array-form-of-integer) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/vikneshkumargj/LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/vikneshkumargj/LeetCode/tree/master/1421-find-numbers-with-even-number-of-digits) |
