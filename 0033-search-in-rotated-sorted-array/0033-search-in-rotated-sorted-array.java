@@ -1,72 +1,49 @@
 class Solution {
     public int search(int[] nums, int target) {
-        int pivot = findpivot(nums);
-        if(pivot==-1)
-        {
-            return binarysearch(nums,target,0,nums.length-1);
-        }
-        else
-        {
-            if(nums[pivot]==target)return pivot;
-            if(nums[0]>target)
-            {
-                return binarysearch(nums,target,pivot+1,nums.length-1);
+        int n = nums.length;
+        if(n==1 && target==nums[0])return (0);
+        int peak = -1;
+        int low = 0;
+        int high = nums.length-1;
+
+        while(low<=high){
+            int mid = low + (high-low) / 2;
+            if(mid<high && nums[mid]>nums[mid+1]){
+                peak = mid;
+                break;
             }
-            else
-            {
-                return binarysearch(nums,target,0,pivot-1);
+            else if(low<mid && nums[mid]<nums[mid-1]){
+                peak = mid-1;
+                break;
+            }
+            else if(nums[mid]<=nums[low]){
+                high = mid -1;
+            }
+            else{
+                low = mid +1;
             }
         }
         
-    }
-    
-    static int findpivot(int[] arr )
-    {
-        int start = 0;
-        int end = arr.length-1;
-        while(start<=end)
-        {
-            int mid = start+(end-start)/2;
-            if(mid<end && arr[mid]>arr[mid+1])
-            {
-                return mid;
+        int ans = -1;
+        if(peak!=-1){
+            ans = bs(nums,target,0,peak);
+            if(ans==-1){
+               ans = bs(nums,target,peak+1,n-1); 
             }
-            else if(start<mid && arr[mid]<arr[mid-1])
-            {
-                return mid-1;
-            }
-            else if(arr[mid]<=arr[start])
-            {
-                end=mid-1;
-            }
-            else if(arr[mid]>=arr[start])
-            {
-                start=mid+1;
-            }
-            
         }
-        return -1;
+        else{
+            ans = bs(nums,target,0,n-1);
+        }
+        return ans;
     }
 
-
-
-    static int binarysearch(int[] arr,int target,int start , int end)
-    {
-        while(start<=end)
-        {
-            int mid = start+(end-start)/2;
-            if(arr[mid]>target)
-            {
-                end=mid-1;
-            }
-            else if (arr[mid]<target)
-            {
-                start=mid+1;
-            }
-            else
-            {
-                return mid;
-            }
+    public static int bs(int[] nums,int target , int low , int high){
+        int n = nums.length;
+        while(low<=high){
+            int mid = low + (high-low) / 2;
+            if(nums[mid]==target)return mid;
+            else if(nums[mid] > target)high = mid - 1;
+            else low = mid + 1;
         }
         return -1;
     }
